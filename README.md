@@ -1,0 +1,2 @@
+# findDupPics
+find duplicates pics
